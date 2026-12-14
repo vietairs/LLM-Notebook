@@ -1,0 +1,4 @@
+overrides:
+  axios: ^0.34.0
+  "@eslint/plugin-kit": ^0.3.4
+  "@babel/runtime": ^7.26.10
